@@ -54,6 +54,22 @@
 ### will be passed : sẽ được truyền
 ### Alias : bí danh 
 ### following  : bên dưới 
+### syntax : cú pháp
+### careful : cẩn thận
+### supplied : được cung cấp
+### attacks  : tấn công
+### prevent : ngăn chặn
+### contact : liên lạc
+### initialize : khởi tạo từ đầu
+### manually : làm thủ công 
+### instead of : thay vì
+### By default : theo mặc định 
+### indicate : chỉ ra , biển thị
+### expression : biểu thức
+### wrap : bao bọc
+### In addition : ngoài ra
+### common : phổ biến
+
 
 
 
