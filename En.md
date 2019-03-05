@@ -64,7 +64,7 @@
 ### manually : làm thủ công 
 ### instead of : thay vì
 ### By default : theo mặc định 
-### indicate : chỉ ra , biển thị
+### indicate : chỉ ra , biểu thị
 ### expression : biểu thức
 ### wrap : bao bọc
 ### In addition : ngoài ra
